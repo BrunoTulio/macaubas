@@ -241,6 +241,73 @@ a {
     text-shadow: 1px 1px 5px rgba(0,0,0,0.5);
 }
 
+/* Poema em Destaque */
+.poema-destaque {
+    padding: 5rem 0;
+    background-color: var(--bg-light);
+}
+
+.poema-box {
+    max-width: 720px;
+    margin: 0 auto;
+    text-align: center;
+    color: var(--white);
+    padding: 3rem 2.5rem;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+    position: relative;
+}
+
+.poema-box::before {
+    content: '\201C';
+    position: absolute;
+    top: -10px;
+    left: 24px;
+    font-size: 6rem;
+    line-height: 1;
+    color: var(--accent-color);
+    opacity: 0.5;
+    font-family: Georgia, serif;
+}
+
+.poema-badge {
+    display: inline-block;
+    padding: 6px 16px;
+    background-color: var(--accent-color);
+    color: var(--text-dark);
+    font-family: 'Outfit', sans-serif;
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 20px;
+    margin-bottom: 1.5rem;
+}
+
+.poema-box h2 {
+    color: var(--primary-dark);
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
+}
+
+.poema-texto {
+    margin: 0;
+    font-size: 1.15rem;
+    line-height: 2;
+    font-style: italic;
+    color: var(--text-dark);
+}
+
+.poema-texto p {
+    margin-bottom: 1.5rem;
+}
+
+.poema-texto p:last-child {
+    margin-bottom: 0;
+}
+
 /* Layout Grids */
 .grid-2 {
     display: grid;
@@ -573,6 +640,19 @@ footer {
     
     .curiosidades-box {
         padding: 2rem;
+    }
+
+    .poema-box {
+        padding: 2rem 1.5rem;
+    }
+
+    .poema-box h2 {
+        font-size: 1.8rem;
+    }
+
+    .poema-texto {
+        font-size: 1rem;
+        line-height: 1.9;
     }
 }
 
